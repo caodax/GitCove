@@ -20,7 +20,7 @@ GitCove 不是把网页套个壳，也不是拿示例数据凑出来的界面。
 
 > **English** — GitCove is an unofficial GitHub client for Android, built from scratch with Kotlin and Jetpack Compose. It talks straight to the official GitHub REST API: no WebView wrapper, no mocked data. Browse trending repositories, search repos / users / issues, read READMEs rendered by GitHub, preview file trees and source (Base64 decoded), switch branches, follow commit history, like & fork, check notifications, and read your feed via `received_events`. Sign in with a personal access token; the token is encrypted with Android Keystore (AES-GCM) and never leaves the device. UI strings are Simplified Chinese. Not affiliated with GitHub, Inc.
 
-## 核心能力
+## 核心能力 · What it does
 
 | 模块 | 做了什么 |
 |---|---|
@@ -31,7 +31,7 @@ GitCove 不是把网页套个壳，也不是拿示例数据凑出来的界面。
 | **通知与动态** | 全部 / 未读筛选、单条与全部标为已读、点击直达对应议题；关注动态基于 `received_events` 拉取并转成中文描述 |
 | **账号** | 个人访问令牌登录，个人主页、我的仓库、星标、粉丝、关注 |
 
-## 三十秒上手
+## 三十秒上手 · Quick Start
 
 ```bash
 git clone <本仓库地址>
@@ -42,7 +42,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 不填令牌也能浏览热门、搜索与仓库详情（匿名额度每小时 60 次）；填写个人访问令牌后额度提升至 5000 次/小时，并解锁星标、通知、动态等功能。令牌只保存在手机本机，经 Android Keystore 的 AES-GCM 加密，不存在明文兜底，也不硬编码在代码里。
 
-## 关于安全与边界
+## 关于安全与边界 · Security & Scope
 
 - **无假数据**：全部内容来自 GitHub 官方 REST API。
 - **无硬编码令牌**：工程、资源、构建脚本中不含任何密钥；`.gitignore` 已排除 `local.properties`。
@@ -52,7 +52,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ---
 
-## 一、技术选型
+## 一、技术选型 · Tech Stack
 
 | 方面 | 选型 | 理由 |
 |---|---|---|
@@ -73,7 +73,7 @@ OAuth 需要注册 OAuth App 并准备一个能接收回调的重定向地址（
 
 ---
 
-## 二、环境要求
+## 二、环境要求 · Requirements
 
 | 软件 | 版本要求 | 说明 |
 |---|---|---|
@@ -90,7 +90,7 @@ OAuth 需要注册 OAuth App 并准备一个能接收回调的重定向地址（
 
 ---
 
-## 三、导入步骤（一步一步照做）
+## 三、导入步骤（一步一步照做） · Import Step by Step
 
 1. 把整个 `GitHubClient` 文件夹复制到电脑上任意位置，**路径里尽量不要有中文和空格**（例如 `D:\AndroidProjects\GitHubClient`）。
 2. 打开 Android Studio。
@@ -103,9 +103,9 @@ OAuth 需要注册 OAuth App 并准备一个能接收回调的重定向地址（
 
 ---
 
-## 四、获取并填写令牌（Token）
+## 四、获取并填写令牌（Token） · Personal Access Token
 
-### 4.1 在 GitHub 网页上生成令牌
+### 4.1 在 GitHub 网页上生成令牌 · Generate on GitHub
 
 1. 用电脑或手机浏览器打开 `https://github.com`，登录你的账号（没有账号先注册）。
 2. 点右上角头像 → **Settings**（设置）。
@@ -124,7 +124,7 @@ OAuth 需要注册 OAuth App 并准备一个能接收回调的重定向地址（
 11. 页面会出现一串以 `ghp_` 开头的字符，点旁边的复制按钮。**这串字符只显示这一次**，关掉页面就看不到了，请立刻粘贴到 App 里或妥善保存。
 12. 安全提醒：这串字符相当于密码，不要发给别人、不要发到群里、不要上传到代码仓库。
 
-### 4.2 在 App 里填写
+### 4.2 在 App 里填写 · Paste into the app
 
 1. 打开 App，底部导航点 **我的**。
 2. 在「粘贴令牌（通常以 ghp_ 开头）」输入框里长按 → 粘贴。
@@ -137,9 +137,9 @@ OAuth 需要注册 OAuth App 并准备一个能接收回调的重定向地址（
 
 ---
 
-## 五、编译与安装到手机
+## 五、编译与安装到手机 · Build & Install
 
-### 5.1 用 Android Studio 安装（推荐）
+### 5.1 用 Android Studio 安装（推荐）· Android Studio (recommended)
 
 **手机端准备：**
 
@@ -157,7 +157,7 @@ OAuth 需要注册 OAuth App 并准备一个能接收回调的重定向地址（
 
 如果不想用真机，可以创建模拟器：**Device Manager → Create Device**，选一个手机型号和 API 34/35 系统镜像，完成后同样点 Run。
 
-### 5.2 用命令行编译（可选）
+### 5.2 用命令行编译（可选）· Command line (optional)
 
 在工程根目录（有 `gradlew` 的那个目录）执行：
 
@@ -183,7 +183,7 @@ gradlew.bat assembleRelease
 
 ---
 
-## 六、常见报错及解决办法
+## 六、常见报错及解决办法 · Troubleshooting
 
 | 报错 / 现象 | 原因 | 解决办法 |
 |---|---|---|
@@ -205,7 +205,7 @@ gradlew.bat assembleRelease
 
 ---
 
-## 七、功能与实现对应关系
+## 七、功能与实现对应关系 · Feature Map
 
 | 模块 | 位置 | 说明 |
 |---|---|---|
@@ -219,7 +219,7 @@ gradlew.bat assembleRelease
 | 关注动态 | `ui/feed/` | 拉取 `GET /users/{username}/received_events`，按事件类型生成中文描述；不做轮询，进入页面或下拉时更新 |
 | 设置 | `ui/settings/`、`ui/about/` | 跟随系统 / 浅色 / 深色主题（DataStore 持久化）、清除本地缓存并显示缓存大小、退出登录（弹窗确认）、关于页 |
 
-### 全局状态反馈
+### 全局状态反馈 · Global UI Feedback
 
 - **加载中**：统一的 `LoadingView`（转圈 + 「加载中…」）
 - **空数据**：统一的 `EmptyView`（图标 + 中文说明 + 刷新按钮）
@@ -229,12 +229,12 @@ gradlew.bat assembleRelease
 - **401**：自动清除失效令牌，回到登录页并提示重新填写
 - **404**：README 不存在不当作错误（显示「该项目没有 README 文件」），其他资源显示「资源不存在或已被删除」
 
-### 数据真实性
+### 数据真实性 · Data Authenticity
 
 - 所有列表与详情都直接请求 `https://api.github.com`，**没有任何写死的假数据**。
 - 令牌只存在本机，不写在代码、资源或 Gradle 脚本中；工程里也没有任何 `local.properties` 密钥注入。
 
-### 已知限制（如实说明）
+### 已知限制（如实说明）· Known Limitations
 
 - 令牌登录只能使用「classic」类型的个人访问令牌；GitHub 新版 fine-grained token 部分接口（如通知）支持不完整，建议用 classic。
 - 匿名访问时 Star / Fork / 关注、通知、动态不可用，且极易触发限流，这是 GitHub 官方策略，不是 App 故障。
@@ -247,7 +247,7 @@ gradlew.bat assembleRelease
 
 ---
 
-## 八、目录结构
+## 八、目录结构 · Project Layout
 
 ```
 GitHubClient/
@@ -315,9 +315,68 @@ GitHubClient/
 
 ---
 
-## 九、代码规范说明
+## 九、代码规范说明 · Code Conventions
 
 - 所有用户可见文字均来自 `res/values/strings.xml`（包括 Toast、错误提示、空状态、倒计时）。
 - 网络错误不抛异常到界面，统一转成 `ApiResult.Error`，由界面展示中文原因。
 - 页面状态统一用 `UiState`：`Loading`、`Empty`、`Error`、`Success`。
 - 代码注释使用中文，标识符使用英文。
+
+## English Documentation
+
+Everything above is written in Simplified Chinese. This section repeats the same information in English for international readers.
+
+### What it is
+
+GitCove is an unofficial GitHub client for Android, written from scratch in Kotlin with Jetpack Compose. It calls the official GitHub REST API directly — there is no WebView wrapper and no mocked data: every repository, commit and notification on screen comes from `api.github.com`.
+
+### Tech stack
+
+| Layer | Choice |
+|---|---|
+| Language / UI | Kotlin 2.0.21, Jetpack Compose (Material 3), Navigation Compose |
+| Architecture | MVVM, single Activity, Hilt DI, coroutines + Flow, Retrofit + Kotlinx Serialization |
+| Local storage | Room (search history, home cache), DataStore (theme mode), Android Keystore AES-GCM (token) |
+| Images | Coil |
+| Build | AGP 8.7.3, Gradle 8.9, JDK 17, compileSdk 35, minSdk 24 |
+
+### Requirements
+
+Android Studio Ladybug or newer with JDK 17, Android SDK 35, and network access to Google Maven and Maven Central. The app itself runs on Android 7.0 (API 24) and above.
+
+### Build and run
+
+```bash
+git clone https://github.com/caodax/GitCove.git
+cd GitCove
+gradlew.bat assembleDebug          # ./gradlew on macOS / Linux
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
+
+### Personal access token
+
+Create a classic personal access token on GitHub (Settings → Developer settings → Personal access tokens) with `repo`, `read:user` and `notifications` scopes, then paste it on the 「我的」(Profile) page inside the app. The token is encrypted with Android Keystore AES-GCM, is never written in plain text, and is removed when you sign out. Without a token the app still browses trending repositories, search and repository details, but is limited to 60 requests per hour and cannot use stars, notifications or the feed.
+
+### Feature map
+
+| Module | Behaviour |
+|---|---|
+| Home / Explore | Trending repositories (stars > 30k), repositories created in the last 30 days, filter by language, pull to refresh, pagination, 24-hour cache of the first page |
+| Search | Repositories / users / issues & pull requests, plus 30 locally stored recent queries |
+| Repository detail | README rendered by GitHub as HTML, file tree and Base64-decoded source preview, commit history, branch switching, language breakdown, license, issue list |
+| Collaboration | Star, fork and Watch state synced through `GET /repos/{owner}/{repo}/subscription`; issue and PR detail with paged comments |
+| Notifications & feed | All / unread filter, mark one or all as read, deep link to the related issue; feed built on `GET /users/{username}/received_events` |
+| Account | Token sign-in, profile, own repositories, starred repositories, followers, following |
+
+### Known limitations
+
+- Classic personal access tokens are recommended; some endpoints behave inconsistently with fine-grained tokens.
+- Anonymous use triggers GitHub rate limits quickly (60 requests/hour); this is GitHub policy, not an app fault.
+- Search is capped at 50 pages (GitHub limits results to 1000).
+- Files larger than 1 MB cannot be previewed, because GitHub does not return their content.
+- Notifications are not polled in the background; they refresh when you open the page or pull to refresh.
+- The UI is Simplified Chinese only.
+
+### Disclaimer
+
+GitCove is a personal learning project. It is not affiliated with, sponsored by, or endorsed by GitHub, Inc. The project name and icon are original works; the “GitHub” word mark is used only to describe objectively which service the app connects to. The Octocat and the GitHub logo are registered trademarks of GitHub, Inc. and are not used here. Please use the app in compliance with the GitHub Terms of Service.
