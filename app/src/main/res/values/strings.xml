@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用 -->
+    <string name="app_name">GitCove</string>
+
+    <!-- 通用 -->
+    <string name="loading">加载中…</string>
+    <string name="retry">重试</string>
+    <string name="refresh">刷新</string>
+    <string name="back">返回</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="clear">清空</string>
+    <string name="empty_default">暂无数据</string>
+    <string name="load_more">加载更多</string>
+    <string name="list_loading_more">正在加载更多…</string>
+    <string name="list_no_more">没有更多了</string>
+    <string name="error_title">加载失败</string>
+    <string name="rate_limit_title">访问过于频繁</string>
+    <string name="rate_limit_desc">预计 %1$s 后恢复，请稍后再试</string>
+    <string name="rate_limit_desc_unknown">已触发 GitHub 访问频率限制，请稍后再试</string>
+
+    <!-- 时间 -->
+    <string name="time_just_now">刚刚</string>
+    <string name="time_minutes_ago">%1$d 分钟前</string>
+    <string name="time_hours_ago">%1$d 小时前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+    <string name="time_seconds">%1$d 秒</string>
+    <string name="time_minutes">%1$d 分钟</string>
+    <string name="time_hours">%1$d 小时</string>
+    <string name="time_less_than_minute">不到 1 分钟</string>
+
+    <!-- 错误 -->
+    <string name="error_network">网络连接失败，请检查网络后重试</string>
+    <string name="error_timeout">请求超时，请稍后重试</string>
+    <string name="error_rate_limit">请求过于频繁，已触发 GitHub 访问限流</string>
+    <string name="error_unauthorized">登录已失效或令牌无效，请重新登录</string>
+    <string name="error_forbidden">没有权限访问该资源</string>
+    <string name="error_not_found">资源不存在或已被删除</string>
+    <string name="error_unprocessable">请求参数有误</string>
+    <string name="error_server">GitHub 服务暂时不可用，请稍后再试</string>
+    <string name="error_unknown">请求失败，请稍后重试</string>
+    <string name="error_parse">数据解析失败</string>
+    <string name="error_login_required">请先登录后再进行操作</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_home">首页</string>
+    <string name="tab_search">搜索</string>
+    <string name="tab_notifications">通知</string>
+    <string name="tab_feed">动态</string>
+    <string name="tab_me">我的</string>
+
+    <!-- 首页 -->
+    <string name="home_title">探索</string>
+    <string name="home_tab_hot">热门</string>
+    <string name="home_tab_trending">趋势</string>
+    <string name="home_language_all">全部语言</string>
+    <string name="home_empty">暂无仓库数据</string>
+
+    <!-- 搜索 -->
+    <string name="search_hint">搜索仓库、用户、议题</string>
+    <string name="search_tab_repos">仓库</string>
+    <string name="search_tab_users">用户</string>
+    <string name="search_tab_issues">议题 / PR</string>
+    <string name="search_prompt">输入关键词后按回车开始搜索</string>
+    <string name="search_history">搜索历史</string>
+    <string name="search_empty">没有找到相关内容</string>
+    <string name="search_type_repo">仓库</string>
+    <string name="search_type_user">用户</string>
+    <string name="search_type_issue">议题</string>
+    <string name="user_type_org">组织</string>
+    <string name="user_type_user">用户</string>
+
+    <!-- 仓库详情 -->
+    <string name="repo_detail_title">仓库详情</string>
+    <string name="repo_tab_readme">说明</string>
+    <string name="repo_tab_files">文件</string>
+    <string name="repo_tab_commits">提交</string>
+    <string name="repo_tab_issues">议题</string>
+    <string name="repo_star">星标</string>
+    <string name="repo_starred">已星标</string>
+    <string name="repo_fork">派生</string>
+    <string name="repo_watch">关注</string>
+    <string name="repo_watching">已关注</string>
+    <string name="repo_branches">选择分支</string>
+    <string name="repo_license">开源协议</string>
+    <string name="repo_license_unknown">未声明</string>
+    <string name="repo_updated">最近更新</string>
+    <string name="repo_no_readme">该项目没有 README 文件</string>
+    <string name="repo_file_empty">此目录为空</string>
+    <string name="repo_parent_dir">返回上级目录</string>
+    <string name="repo_commits_empty">暂无提交记录</string>
+    <string name="repo_star_success">已星标</string>
+    <string name="repo_unstar_success">已取消星标</string>
+    <string name="repo_fork_success">已创建派生仓库，稍后可在你的仓库中查看</string>
+    <string name="repo_watch_success">已关注该仓库</string>
+    <string name="repo_unwatch_success">已取消关注</string>
+    <string name="file_too_large">文件超过 1MB，无法在线预览</string>
+    <string name="file_binary">该文件为二进制文件，无法预览</string>
+    <string name="file_unavailable">无法预览该文件</string>
+    <string name="file_truncated">文件过长，仅显示前 20 万字符</string>
+
+    <!-- 议题与 PR -->
+    <string name="issues_tab_open">开启</string>
+    <string name="issues_tab_closed">已关闭</string>
+    <string name="issues_empty">没有符合条件的议题</string>
+    <string name="issues_pull_request">PR</string>
+    <string name="issue_detail_title">议题详情</string>
+    <string name="issue_state_open">开启中</string>
+    <string name="issue_state_closed">已关闭</string>
+    <string name="issue_no_body">没有填写描述</string>
+    <string name="issue_labels">标签</string>
+    <string name="issue_assignees">指派给</string>
+    <string name="issue_comments_title">评论（%1$d）</string>
+    <string name="issue_no_comments">暂无评论</string>
+    <string name="issue_comments_load_more">加载更多评论</string>
+    <string name="issue_comments_no_more">没有更多评论</string>
+
+    <!-- 账号 -->
+    <string name="me_title">我的</string>
+    <string name="login_title">登录 GitHub</string>
+    <string name="login_desc">使用 GitHub 个人访问令牌登录，令牌只保存在本机并加密存储，不会上传到任何第三方。</string>
+    <string name="login_token_hint">粘贴令牌（通常以 ghp_ 开头）</string>
+    <string name="login_button">保存并登录</string>
+    <string name="login_verifying">正在验证…</string>
+    <string name="login_invalid_empty">请先粘贴令牌再点击登录</string>
+    <string name="login_error_title">登录失败</string>
+    <string name="login_step_title">如何获取令牌？</string>
+    <string name="login_step_1">1. 用浏览器打开 github.com 并登录你的账号</string>
+    <string name="login_step_2">2. 进入 Settings → Developer settings → Personal access tokens → Tokens (classic)</string>
+    <string name="login_step_3">3. 点击 Generate new token (classic)，勾选 repo、read:user、notifications 后生成</string>
+    <string name="login_step_4">4. 复制生成的那串字符，粘贴到上面的输入框并保存</string>
+    <string name="login_expired_hint">如果提示登录失效，请重新生成令牌后再粘贴。</string>
+    <string name="profile_repos">仓库</string>
+    <string name="profile_starred">星标</string>
+    <string name="profile_followers">粉丝</string>
+    <string name="profile_following">关注</string>
+    <string name="profile_repos_empty">还没有公开仓库</string>
+    <string name="profile_starred_empty">还没有星标过的仓库</string>
+    <string name="profile_followers_empty">暂无粉丝</string>
+    <string name="profile_following_empty">暂无关注</string>
+    <string name="profile_public_repos">公开仓库</string>
+
+    <!-- 通知 -->
+    <string name="notify_title">通知</string>
+    <string name="notify_all">全部</string>
+    <string name="notify_unread">未读</string>
+    <string name="notify_empty">暂无通知</string>
+    <string name="notify_mark_all_read">全部标为已读</string>
+    <string name="notify_mark_all_success">已全部标为已读</string>
+    <string name="notify_login_needed">登录后才能查看通知</string>
+    <string name="notify_go_login">去登录</string>
+    <string name="notify_reason_default">动态</string>
+    <string name="notify_reason_assign">被指派</string>
+    <string name="notify_reason_author">你创建的</string>
+    <string name="notify_reason_comment">有新评论</string>
+    <string name="notify_reason_ci">构建动态</string>
+    <string name="notify_reason_invitation">邀请</string>
+    <string name="notify_reason_manual">手动订阅</string>
+    <string name="notify_reason_mention">被提及</string>
+    <string name="notify_reason_review_requested">请求评审</string>
+    <string name="notify_reason_state_change">状态变化</string>
+    <string name="notify_reason_subscribed">已订阅</string>
+    <string name="notify_reason_team_mention">团队被提及</string>
+    <string name="notify_reason_security">安全提醒</string>
+    <string name="notify_reason_approval">请求批准</string>
+
+    <!-- 动态 -->
+    <string name="feed_title">动态</string>
+    <string name="feed_empty">暂无动态</string>
+    <string name="feed_login_needed">登录后查看关注动态</string>
+    <string name="feed_watch">%1$s 星标了 %2$s</string>
+    <string name="feed_fork">%1$s 派生了 %2$s</string>
+    <string name="feed_push">%1$s 向 %2$s 推送了 %3$d 个提交</string>
+    <string name="feed_issue_opened">%1$s 在 %2$s 提交了议题 #%3$d</string>
+    <string name="feed_issue_closed">%1$s 关闭了 %2$s 的议题 #%3$d</string>
+    <string name="feed_issue_action">%1$s 更新了 %2$s 的议题 #%3$d</string>
+    <string name="feed_issue_comment">%1$s 评论了 %2$s 的议题 #%3$d</string>
+    <string name="feed_pr_opened">%1$s 在 %2$s 提交了 PR #%3$d</string>
+    <string name="feed_pr_merged">%1$s 合并了 %2$s 的 PR #%3$d</string>
+    <string name="feed_pr_action">%1$s 更新了 %2$s 的 PR #%3$d</string>
+    <string name="feed_create">%1$s 在 %2$s 创建了%3$s</string>
+    <string name="feed_delete">%1$s 在 %2$s 删除了一个分支或标签</string>
+    <string name="feed_release">%1$s 在 %2$s 发布了版本 %3$s</string>
+    <string name="feed_public">%1$s 将 %2$s 设为公开</string>
+    <string name="feed_other">%1$s 在 %2$s 有新动态</string>
+    <string name="ref_repository">新仓库</string>
+    <string name="ref_branch">新分支</string>
+    <string name="ref_tag">新标签</string>
+    <string name="ref_other">新内容</string>
+
+    <!-- 设置与关于 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_theme">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_account">账号</string>
+    <string name="settings_token">个人访问令牌</string>
+    <string name="settings_token_set">已配置</string>
+    <string name="settings_token_unset">未配置</string>
+    <string name="settings_logout">退出登录</string>
+    <string name="logout_confirm_message">确定要退出登录并清除本机上的令牌吗？</string>
+    <string name="logout_success">已退出登录</string>
+    <string name="settings_storage">存储</string>
+    <string name="settings_clear_cache">清除本地缓存</string>
+    <string name="settings_cache_title">本地缓存</string>
+    <string name="settings_cache_size">当前缓存大小：%1$s</string>
+    <string name="settings_cache_cleared">缓存已清除</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_help">使用说明</string>
+    <string name="settings_help_value">在「我的」页面填写令牌登录后可查看更多内容；未登录时可以浏览公开的仓库、用户与议题。首页列表会缓存第一页内容，断网时也能看到上次的结果。</string>
+    <string name="about_title">关于</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_desc">这是一个使用 GitHub 官方接口的 Android 客户端示例，全中文界面，适合学习现代 Android 开发。</string>
+    <string name="about_tech">技术栈</string>
+    <string name="about_tech_value">Kotlin · Jetpack Compose · Material 3 · Hilt · Retrofit · OkHttp · Room · DataStore · Coil</string>
+    <string name="about_api">数据来源</string>
+    <string name="about_api_value">GitHub REST API（api.github.com），所有内容均来自官方接口，登录使用个人访问令牌。</string>
+    <string name="about_note">本应用仅用于学习交流，与 GitHub 官方无关。</string>
+</resources>
