@@ -18,6 +18,8 @@ GitCove 不是把网页套个壳，也不是拿示例数据凑出来的界面。
 
 界面覆盖：探索首页、搜索、仓库详情、议题与 PR、账号与个人主页、通知、关注动态、设置与关于。
 
+> **English** — GitCove is an unofficial GitHub client for Android, built from scratch with Kotlin and Jetpack Compose. It talks straight to the official GitHub REST API: no WebView wrapper, no mocked data. Browse trending repositories, search repos / users / issues, read READMEs rendered by GitHub, preview file trees and source (Base64 decoded), switch branches, follow commit history, like & fork, check notifications, and read your feed via `received_events`. Sign in with a personal access token; the token is encrypted with Android Keystore (AES-GCM) and never leaves the device. UI strings are Simplified Chinese. Not affiliated with GitHub, Inc.
+
 ## 核心能力
 
 | 模块 | 做了什么 |
