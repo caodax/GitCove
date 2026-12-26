@@ -12,6 +12,10 @@
 ![Target](https://img.shields.io/badge/compileSdk-35-3DDC84?logo=android&logoColor=white)
 ![AGP](https://img.shields.io/badge/AGP-8.7.3-02303A?logo=gradle&logoColor=white)
 
+[![Release](https://img.shields.io/github/v/release/caodax/GitCove?color=6366f1&label=release)](https://github.com/caodax/GitCove/releases/latest)
+[![License](https://img.shields.io/github/license/caodax/GitCove?color=22c55e)](https://github.com/caodax/GitCove/blob/main/LICENSE)
+[![Download](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-APK-3DDC84?logo=android&logoColor=white)](https://github.com/caodax/GitCove/releases/latest)
+
 </div>
 
 GitCove 不是把网页套个壳，也不是拿示例数据凑出来的界面。它用 Kotlin 与 Jetpack Compose 从第一行开始写起，所有列表、详情、分页、错误提示都直连 `api.github.com`，你在屏幕上看到的每一条仓库、每一次提交、每一个通知，都是真实的 GitHub 数据。
@@ -30,6 +34,16 @@ GitCove 不是把网页套个壳，也不是拿示例数据凑出来的界面。
 | **协作** | 星标、派生、Watch 关注状态实时同步；议题与 PR 详情、评论分页加载 |
 | **通知与动态** | 全部 / 未读筛选、单条与全部标为已读、点击直达对应议题；关注动态基于 `received_events` 拉取并转成中文描述 |
 | **账号** | 个人访问令牌登录，个人主页、我的仓库、星标、粉丝、关注 |
+
+## 直接下载安装 · Download
+
+不想自己编译，可以直接装打包好的版本：
+
+**[⬇ 下载 GitCove v1.0.0 APK](https://github.com/caodax/GitCove/releases/latest/download/app-debug.apk)** · 18.9 MB · 适用 Android 8.0 及以上
+
+安装后首次启动，在「设置 → 账号」填入 GitHub 个人访问令牌（Personal Access Token）即可登录。令牌建议只勾选 `repo`、`read:user`、`notifications` 三项权限，它只保存在手机本地，经 Android Keystore 加密。
+
+> 当前为 Debug 签名版本，体积偏大但可直接安装；后续会提供更小的签名 Release 版本。
 
 ## 三十秒上手 · Quick Start
 
